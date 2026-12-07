@@ -1,0 +1,53 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 300 260">
+
+    <g fill="#faf5ff"
+       stroke="#25212b"
+       stroke-width="4"
+       stroke-linecap="round"
+       stroke-linejoin="round">
+
+        <path d="
+            M145 40
+            C125 15 90 25 80 50
+            C45 42 25 75 40 100
+            C10 125 30 165 65 165
+            C65 200 110 210 145 185
+            C175 215 220 195 225 170
+            C260 175 285 135 260 110
+            C280 75 245 45 220 55
+            C205 20 165 20 145 40
+            Z
+        "/>
+
+        <path d="M135 190 L145 225 L160 230 L165 193"/>
+
+        <path d="M145 40 Q125 65 145 90 Q165 120 145 185"
+              fill="none"/>
+
+        <path d="M80 50 Q110 50 110 80"
+              fill="none"/>
+
+        <path d="M40 100 Q75 80 95 115"
+              fill="none"/>
+
+        <path d="M65 165 Q95 145 110 165"
+              fill="none"/>
+
+        <path d="M220 55 Q185 55 180 85"
+              fill="none"/>
+
+        <path d="M260 110 Q225 90 210 125"
+              fill="none"/>
+
+        <path d="M225 170 Q190 145 180 170"
+              fill="none"/>
+
+        <path d="M245 25 L260 10" fill="none"/>
+        <path d="M265 45 L285 40" fill="none"/>
+        <path d="M40 30 L25 15" fill="none"/>
+
+    </g>
+
+</svg>

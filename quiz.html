@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADHD Awareness Quiz</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <a class="logo" href="index.html">Understanding ADHD</a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="learn.html">Learn</a>
+            <a href="experience.html">Experience</a>
+            <a class="active" href="quiz.html">Quiz</a>
+            <a href="resources.html">Resources</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-title">
+            <h1>How Much Do You Know About ADHD?</h1>
+            <p>Learn, unlearn, and challenge common misconceptions.</p>
+        </section>
+
+        <section class="quiz-container" id="awareness-quiz">
+
+            <div class="quiz-top">
+                <span id="awareness-progress">Question 1 of 10</span>
+                <span id="awareness-score">Score: 0</span>
+            </div>
+
+            <div class="progress-track">
+                <div id="awareness-bar"></div>
+            </div>
+
+            <div class="day-icon">🧠</div>
+
+            <h2 id="awareness-question"></h2>
+
+            <div id="awareness-answers"></div>
+
+            <div class="feedback"
+                 id="awareness-feedback"
+                 aria-live="polite"
+                 hidden>
+            </div>
+
+            <div class="day-controls">
+
+                <button class="button"
+                        id="awareness-restart">
+                    Start Over
+                </button>
+
+                <button class="button"
+                        id="awareness-next"
+                        disabled>
+                    Next Question →
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="day-complete"
+                 id="awareness-results"
+                 hidden>
+
+            <div class="day-icon">🎉</div>
+
+            <h1>Quiz Complete!</h1>
+
+            <p>You scored</p>
+
+            <div id="final-quiz-score"></div>
+
+            <h2 id="quiz-result-message"></h2>
+
+            <p>
+                Understanding ADHD is not about getting
+                every answer right. It is about being
+                willing to learn and challenge assumptions.
+            </p>
+
+            <button class="button" id="awareness-retry">
+                Try Again
+            </button>
+
+            <a class="button" href="resources.html">
+                Explore Resources →
+            </a>
+
+        </section>
+
+        <p class="disclaimer">
+            This quiz tests your knowledge of ADHD.
+            It is not a screening tool or medical diagnosis.
+        </p>
+
+    </main>
+
+    <footer>
+        <p>Understanding ADHD | INFO-I 310 Multimedia Artifact Project</p>
+        <p>Created by Jaanavi Meka</p>
+        <p>For educational purposes, not medical diagnosis.</p>
+    </footer>
+
+</body>
+</html>
